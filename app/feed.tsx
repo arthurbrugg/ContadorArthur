@@ -35,6 +35,9 @@ export default function Feed() {
         <Pressable style={styles.actionButtonSecondary} onPress={() => router.push('/api')}>
           <Text style={styles.actionButtonTextSecondary}>Buscar CEP</Text>
         </Pressable>
+        <Pressable style={styles.actionButton} onPress={() => router.push('/cardapio')}>
+          <Text style={styles.actionButtonTextSecondary}>🍔 Abrir Cardápio</Text>
+        </Pressable>
       </View>
 
       <View style={styles.secaoAtividade}>
